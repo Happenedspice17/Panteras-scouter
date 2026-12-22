@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 ## Qué es
 PANTERAS Scouting: app web de scouting FRC (temporada 2026) del equipo Panteras 2283. `main` solo tiene LICENSE y archivos del repo; `gh-pages` tiene el build compilado que sirve GitHub Pages. El código fuente no está en el repo: no reconstruyas la app desde el bundle; si Charles sube el fuente, va a `main`.
